@@ -42,7 +42,7 @@
     "ip6addr": "0.2.5",
     "jest": "30.5.2",
     "prettier": "3.10.1",
-    "semantic-release": "25.0.9",
+    "semantic-release": "26.0.1",
     "sinon": "22.1.0",
     "typescript": "7.0.2"
   },
