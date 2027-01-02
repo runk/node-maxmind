@@ -27,7 +27,7 @@
     "Mariano Facundo Scigliano @MarianoFacundoArch"
   ],
   "dependencies": {
-    "mmdb-lib": "3.0.5",
+    "mmdb-lib": "3.0.7",
     "tiny-lru": "13.1.1"
   },
   "devDependencies": {
