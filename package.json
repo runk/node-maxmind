@@ -35,7 +35,7 @@
     "@swc/jest": "0.2.39",
     "@types/ip6addr": "0.2.6",
     "@types/jest": "30.0.0",
-    "@types/netmask": "2.0.6",
+    "@types/netmask": "2.1.1",
     "@types/node": "26.6.12",
     "@types/sinon": "22.0.2",
     "ip-address": "10.7.8",
