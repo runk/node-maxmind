@@ -44,7 +44,7 @@
     "prettier": "3.10.3",
     "semantic-release": "26.0.3",
     "sinon": "22.1.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "repository": "https://github.com/runk/node-maxmind",
   "bugs": {
